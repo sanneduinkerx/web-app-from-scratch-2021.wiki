@@ -47,7 +47,7 @@ if(request.status >= 200 && request.status < 400){`
 ## Result week 1:
 ![](https://user-images.githubusercontent.com/60745348/107945935-9c1c3480-6f90-11eb-8a1e-10b088f5e6cf.png)
 
-### Feedback:
+### Feedback from peers:
 **Repo:**
 - Put a description about the application
 - Files in .gitignore
