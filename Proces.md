@@ -1,9 +1,22 @@
 Here you will find the proces and steps i took to get to the end result.
 
+# Table of contents
+
+- [Week 1](#week-1---1-feb-2021)
+   * [Result week 1](#result-week-1)
+   * [Feedback from peers](#feedback-from-peers)
+- [Week 2](#week-2---8-feb-2021)
+   * [To Do this week](#to-do)
+   * [Result week 2](#result-week-2)
+   * [Feedback from peers](#feedback-from-peers-1)
+- [Week 1](#week-3---15-feb-2021)
+   * [To Do this week](#to-do-1)
+   * []
+
 # Week 1 - 1 feb 2021
 In the first week i retrieved data from the API LastFM with XMLhttpRequest. As example i used the artist ACDC to get data.
 
-`var url = 'http://ws.audioscrobbler.com/2.0/?method=artist.gettopalbums&artist=acdc&api_key=9445b881096d29d7c6de9f9d2eb6b50d&format=json';`
+`var url = 'http://ws.audioscrobbler.com/2.0/?method=artist.gettopalbums&artist=acdc&api_key='apikey'&format=json';`
 
 `var request = new XMLHttpRequest();` 
 
