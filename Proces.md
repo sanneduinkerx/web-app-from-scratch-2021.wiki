@@ -44,8 +44,29 @@ if(request.status >= 200 && request.status < 400){`
         console.log('error');
     };`
 
-### Result week 1:
+## Result week 1:
 ![](https://user-images.githubusercontent.com/60745348/107945935-9c1c3480-6f90-11eb-8a1e-10b088f5e6cf.png)
+
+### Feedback:
+**Repo:**
+- Put a description about the application
+- Files in .gitignore
+- State which API you use in your application
+
+**Code:**
+- Tip to use fetch to get data instead of XMLrequest
+- I used ES5 and ES6 functions plus ES5 var instead of const or let, code wasn't consistent. 
+- split API url into variables like this:
+
+`const method = 'artist.gettopalbums'`
+
+`const artist = 'acdc'`
+
+`const apiKey= '9445b881096d29d7c6de9f9d2eb6b50d'`
+
+`const url = https://ws.audioscrobbler.com/2.0/?method=${method}&artist=${artist}&api_key=${apiKey}&format=json`
+
+- As a tip to not put everything in the if\else statement, because i render it in the if/else in a forEach
 
 # Week 2 - 8 feb 2021
 
