@@ -165,7 +165,7 @@ I had some issues with my localhost and it took some time in the terminal and ch
 # Week 3 - 15 feb 2021
 
 ### to do:
-- [ ] Filter albums that are empty
+- [ ] filter albums that are empty (manipulate data, with filter or sort)
 - [ ] Detail page router
 - [ ] change overview page
 - [ ] more feedback to user (in search input more hints plus on overview page)
