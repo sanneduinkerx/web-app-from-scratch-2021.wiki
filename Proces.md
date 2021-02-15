@@ -70,4 +70,92 @@ if(request.status >= 200 && request.status < 400){`
 
 # Week 2 - 8 feb 2021
 
+### to do:
+- [X] Change ES5 var
+- [X] Split the API url
+- [X] try to use fetch instead of XMLhttpRequest
+- [X] split the code, forEach function outside if/else statement
+- [X] Modules
+- [X] Actor and Interaction Diagram
+
+I started by first processing the feedback step by step. I changed the ES5 `var` to `const`. After that i split up the URL from the API:
+
+    const endpoint = 'https://ws.audioscrobbler.com/2.0/?method=';
+    const method = 'artist.gettopalbums'; 
+    const apiKey = 'apiKey-Code';
+    const url = `${endpoint}${method}&artist=${artistName}&api_key=${apiKey}&format=json`; 
+
+After that I used fetch to get the data, with promises: 
+
+    return fetch(url)
+        .then(response => response.json())
+        .then(data => {            
+            console.log(data);
+            showResults(data);
+        })
+        // if url or api doesn't work it sends
+        .catch((err) => console.log('error')); 
+    };
+
+I added an extra feature so the user can now search every artist within the API in an input field. I added an eventListener 'submit' on the input field and sent the input value, the artist the user searches for, to the function to get the data from de JSON file. So the API URL automatically has the artist name the user wants to search for in the url. For example if the user wants albums from Queen: const url = `${endpoint}${method}&artist=${artistName}&api_key=${apiKey}&format=json` The _artistName_ would then be Queen within the url.
+
+For extra feedback to the user i also added: 
+
+    const searchResult = document.createElement('p');
+    searchResult.textContent = `Showing results for '${artistName}'`; 
+    section.appendChild(searchResult);
+
+This will show above the albums as example it can show 'Showing results for 'Queen''. So the user knows what he/she searched for.
+
+After i processed all the feedback my next step was to make a Actor and Interaction diagram so that its clear what the flow is in my code and which actors i need in my code:
+
+![](https://user-images.githubusercontent.com/60745348/107972823-aea86500-6fb4-11eb-8994-37f3faae8b62.png) 
+![](https://user-images.githubusercontent.com/60745348/107972826-b0722880-6fb4-11eb-8000-e2e80a772126.png) 
+
+When my diagrams were finished i started to split up my code into modules. With the following actors: 
+- main.js
+- api.js (get API data)
+- render.js (data rendering in HTML)
+- search.js (the eventListener)
+
+To link the script with modules i used the following line and added it in my body in my index.html:
+
+   `<script src="js/main.js" type="module"></script>`
+
+I had some issues with my localhost and it took some time in the terminal and changing directories until it worked, the problem was probably Icloud and rights. But after that it worked and i could use my localhost with the modules, because modules don't work within the file system on my own computer.
+
+## Result week 2:
+![](https://user-images.githubusercontent.com/60745348/107972153-b61b3e80-6fb3-11eb-9ce9-f24db1268124.png)
+
+### Feedback from peers:
+**Repo:**
+- Show more content + code of your process per week
+- Put process in Wiki, not ReadMe
+- Put a description of my API and Web App in Readme plus an installation guide.
+
+**Web App:**
+- Overview page is a bit empty no content only input field small, as a tip maybe show popular music here
+- Some albums didn't have a cover photo or where completely empty
+- A tip was to give more feedback to user, it wasn't clear what you have to search for in the input
+
+**Code:**
+- Consistent coding, i put comments besides AND above code, someone said as a tip that it was cleaner to put comments above code.
+- I linked my script in the body but because modules are deferred by default its better to put it in the head in my index.html.
+- Provide a solid HTML document (article and section didn't have an heading)
+- Filter empty or broken albums in overview page
+- Refactor waterfall code to returning values (could have)
+- Implement a router and routes to detail page
+
+**Diagram:**
+- Actor diagram: put arrows between actors to show dependencies.
+
 # Week 3 - 15 feb 2021
+
+### to do:
+- [ ] Filter albums that are empty
+- [ ] Detail page router
+- [ ] change overview page
+- [ ] more feedback to user (in search input more hints plus on overview page)
+- [ ] Refactor code (waterfall code)
+- [X] Actor diagram show dependencies
+- [X] change Readme (write proces in Wiki)
