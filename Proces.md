@@ -172,3 +172,27 @@ I had some issues with my localhost and it took some time in the terminal and ch
 - [ ] Refactor code (waterfall code)
 - [X] Actor diagram show dependencies
 - [X] change Readme (write proces in Wiki)
+
+I changed the actor diagram and now it has arrows to show the dependencies. 
+
+![]()
+
+After that I added the routie.js from Greg Allen, [http://projects.jga.me/routie](http://projects.jga.me/routie). To implement routes to a detailpage when a user clicks on an album. I linked the script at the bottom of the body in index.html.
+Next I added a link around the paragraph and image that gets rendered after the data is fetched. That link has the name #album/album.name when the user clicks on it. 
+
+I added the following to the module document render.js:
+
+    const link = document.createElement('a');
+    link.href = '#album/${loading.name}'; 
+    link.appendChild(img);
+    link.appendChild(p);
+
+After that i made a function in the main.js:
+
+    function router() {
+        routie('album/:albumName', function(albumName){
+        console.log(albumName);
+        });
+    };
+
+So when the user clicks on an album and the window browser has an #album/albumName, that function gets called.
