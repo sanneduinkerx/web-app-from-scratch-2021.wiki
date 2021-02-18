@@ -11,7 +11,7 @@ Here you will find the proces and steps i took to get to the end result.
    * [Feedback from peers](#feedback-from-peers-1)
 - [Week 3](#week-3---15-feb-2021)
    * [To Do this week](#to-do-1)
-
+   * [Feedback from peers](#feedback-from-peers-2)
 # Week 1 - 1 feb 2021
 In the first week i retrieved data from the API LastFM with XMLhttpRequest. As example i used the artist ACDC to get data.
 
@@ -199,4 +199,7 @@ I also changed the first 'page' in the browser the user sees when it first enter
 
 ![](https://user-images.githubusercontent.com/60745348/108399981-0516dd00-721b-11eb-9880-47a3bc230d24.png)
 
-There is some more feedback so the user knows what to do within the app.
+There is some more feedback so the user knows what to do within the app. 
+So this week, i changed my ReadMe, made pages in my Wiki for the process to the end result. I added the routie.js, js routing library en tested it within my code if it worked. I added some more features and content to give the user more feedback. Plus i changed the diagrams.
+
+### Feedback from peers:
