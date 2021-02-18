@@ -11,7 +11,6 @@ Here you will find the proces and steps i took to get to the end result.
    * [Feedback from peers](#feedback-from-peers-1)
 - [Week 3](#week-3---15-feb-2021)
    * [To Do this week](#to-do-1)
-   * []
 
 # Week 1 - 1 feb 2021
 In the first week i retrieved data from the API LastFM with XMLhttpRequest. As example i used the artist ACDC to get data.
@@ -164,7 +163,7 @@ I had some issues with my localhost and it took some time in the terminal and ch
 
 # Week 3 - 15 feb 2021
 
-### to do:
+### To do:
 - [ ] filter albums that are empty (manipulate data, with filter or sort)
 - [ ] Detail page router
 - [X] change overview page
@@ -198,6 +197,6 @@ After that i made a function in the main.js:
 So when the user clicks on an album and the window browser has an #album/albumName, that function gets called.
 I also changed the first 'page' in the browser the user sees when it first enters the app:
 
-![]()
+![](https://user-images.githubusercontent.com/60745348/108399981-0516dd00-721b-11eb-9880-47a3bc230d24.png)
 
 There is some more feedback so the user knows what to do within the app.
