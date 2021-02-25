@@ -203,3 +203,15 @@ There is some more feedback so the user knows what to do within the app.
 So this week, i changed my ReadMe, made pages in my Wiki for the process to the end result. I added the routie.js, js routing library en tested it within my code if it worked. I added some more features and content to give the user more feedback. Plus i changed the diagrams.
 
 ### Feedback from peers:
+- Change actor diagram
+- Make a detailpage
+- add filter to filter albums without any content
+- An error or loading state toward user for feedback
+
+### To do before deadline:
+- [ ] filter albums that are empty (manipulate data, with filter or sort)
+- [ ] Detail page router
+- [ ] Change diagrams
+- [ ] Error and/or loading state for feedback
+- [ ] clean code, refactor code more structure.
+- [ ] add info javascript fundamentals to ReadMe plus installation guide
