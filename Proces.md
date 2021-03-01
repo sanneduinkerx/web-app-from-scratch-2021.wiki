@@ -209,8 +209,8 @@ So this week, i changed my ReadMe, made pages in my Wiki for the process to the 
 - An error or loading state toward user for feedback
 
 ### To do before deadline:
-- [ ] filter albums that are empty (manipulate data, with filter or sort)
-- [ ] Detail page router
+- [X] filter albums that are empty (manipulate data, with filter or sort)
+- [X] Detail page router
 - [ ] Change diagrams
 - [ ] Error and/or loading state for feedback
 - [ ] clean code, refactor code more structure.
