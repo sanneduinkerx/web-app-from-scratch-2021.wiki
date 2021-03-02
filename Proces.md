@@ -211,7 +211,7 @@ So this week, i changed my ReadMe, made pages in my Wiki for the process to the 
 ### To do before deadline:
 - [X] filter albums that are empty (manipulate data, with filter or sort)
 - [X] Detail page router
-- [ ] Change diagrams
-- [ ] Error and/or loading state for feedback
-- [ ] clean code, refactor code more structure.
-- [ ] add info javascript fundamentals to ReadMe plus installation guide
+- [X] Change diagrams
+- [X] Error and/or loading state for feedback
+- [X] clean code, refactor code more structure.
+- [X] add info javascript fundamentals to ReadMe plus installation guide
